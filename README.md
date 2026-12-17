@@ -8,9 +8,36 @@ AWS 高可用性 Web3層アーキテクチャ構築（CloudFormation / IaC）
 
 2. システム構成図
 
-(※ここに Draw.io 等で作成した構成図画像を配置：![システム構成図](./images/architecture.png))
-コードを表示
-図式の SVG をダウンロード
+flowchart LR
+    User([インターネット / ユーザー]) -->|HTTP: 80| IGW[Internet Gateway]
+
+    subgraph VPC [VPC: 10.0.0.0/16]
+        IGW --> ALB[ALB: alb-sg]
+
+        subgraph AZ1 [ap-northeast-1a]
+            subgraph Pub1a [Public Subnet: 10.0.1.0/24]
+                EC2_1A[EC2: Web-1A / web-sg]
+            end
+            subgraph Priv1a [Private Subnet: 10.0.11.0/24]
+                RDS[(RDS: MySQL / db-sg)]
+            end
+        end
+
+        subgraph AZ2 [ap-northeast-1c]
+            subgraph Pub1c [Public Subnet: 10.0.2.0/24]
+                EC2_1C[EC2: Web-1C / web-sg]
+            end
+            subgraph Priv1c [Private Subnet: 10.0.12.0/24]
+                Standby[予備サブネット]
+            end
+        end
+
+        ALB -->|HTTP: 80| EC2_1A
+        ALB -->|HTTP: 80| EC2_1C
+        EC2_1A -->|MySQL: 3306| RDS
+        EC2_1C -->|MySQL: 3306| RDS
+    end
+
 
 3. 使用技術・AWSサービス一覧
 
