@@ -46,12 +46,12 @@ flowchart LR
 ## 3. 動作確認エビデンス（構築・負荷分散・IaC完了画面）
 
 ### ALBによるマルチAZ負荷分散の切り替え確認（1A / 1C）
-![Web動作確認](./web-test.png)
+![Web動作確認1](./web-test.png/FireShot%20Capture%20592%20-%20-%20[https://amazonaws.com].png)
+![Web動作確認2](./web-test.png/FireShot%20Capture%20593%20-%20-%20[https://amazonaws.com].png)
 
-### CloudFormationによる全自動構築完了（CREATE_COMPLETE）
-![CloudFormation完了](./cfn-complete.png)
-
----
+### CloudFormationによる全自動構築の切り替え確認（1A / 1C）
+![CloudFormation動作確認1](./cfn-complete.png/FireShot%20Capture%20600%20-%20-%20[https://amazonaws.com].png)
+![CloudFormation動作確認2](./cfn-complete.png/FireShot%20Capture%20601%20-%20-%20[https://amazonaws.com].png)
 
 ## 4. 使用技術・AWSサービス一覧
 
