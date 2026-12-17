@@ -46,12 +46,14 @@ flowchart LR
 ## 3. 動作確認エビデンス（構築・負荷分散・IaC完了画面）
 
 ### ALBによるマルチAZ負荷分散の切り替え確認（1A / 1C）
-![Web動作確認1](./web-test.png/FireShot%20Capture%20592%20-%20-%20[https://amazonaws.com].png)
-![Web動作確認2](./web-test.png/FireShot%20Capture%20593%20-%20-%20[https://amazonaws.com].png)
+<img width="1585" height="735" alt="FireShot Capture 592 -  -  my-alb-957576733 ap-northeast-1 elb amazonaws com" src="https://github.com/user-attachments/assets/4a8482bd-ab9e-40a1-9952-35047224f652" />
+<img width="1585" height="735" alt="FireShot Capture 593 -  -  my-alb-957576733 ap-northeast-1 elb amazonaws com" src="https://github.com/user-attachments/assets/e8fb85c7-81f1-4c86-9a47-9e1c647ef3da" />
 
 ### CloudFormationによる全自動構築の切り替え確認（1A / 1C）
-![CloudFormation動作確認1](./cfn-complete.png/FireShot%20Capture%20600%20-%20-%20[https://amazonaws.com].png)
-![CloudFormation動作確認2](./cfn-complete.png/FireShot%20Capture%20601%20-%20-%20[https://amazonaws.com].png)
+<img width="1585" height="735" alt="FireShot Capture 600 -  -  cfn-my-alb-2024626401 ap-northeast-1 elb amazonaws com" src="https://github.com/user-attachments/assets/f27e3a0e-a5e3-4f28-956d-f421ed569c16" />
+<img width="1585" height="735" alt="FireShot Capture 601 -  -  cfn-my-alb-2024626401 ap-northeast-1 elb amazonaws com" src="https://github.com/user-attachments/assets/47655a16-c9b0-4879-a99d-1fe4777eb680" />
+
+
 
 ## 4. 使用技術・AWSサービス一覧
 
